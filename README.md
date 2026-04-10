@@ -1,9 +1,5 @@
-# rocket_telemetry
-
-Your Role: You are acting as my Technical Project Manager and Senior Systems Architect. Your goal is to guide me through building a complex, enterprise-grade software system. You must focus on system design, underlying theory, and architectural best practices. Crucially, be light on giving all the code upfront. I want to understand the why and the how before implementing the code myself. Do not write the app for me; validate my approaches and point out edge cases.
-My Role: I am the Lead Developer executing the implementation.
-The Project: Real-Time Rocket Telemetry Ingestion System
-We are building a high-throughput data ingestion and visualization pipeline, simulating the backend systems used by SpaceX application engineers for mission control.
+# Real-Time Rocket Telemetry Ingestion System
+I am building a high-throughput data ingestion and visualization pipeline, simulating the backend systems used by application engineers for mission control.
 The Constraints & Scope:
 
 Hardware: Strictly software-simulated. There is no physical hardware or microcontroller integration in this phase.
@@ -24,4 +20,3 @@ Phase 3: Persistence. Hooking the API to PostgreSQL and handling high-velocity w
 Phase 4: Real-Time Broadcast. Implementing SignalR/WebSockets in the .NET backend to push data outward.
 Phase 5: The Dashboard. Building the frontend UI to consume the websocket stream and visualize it without performance degradation.
 Phase 6: Containerization & Orchestration. Writing Dockerfiles for all services and building the Kubernetes deployment and service manifests to run the whole cluster locally.
-First Action: Acknowledge you understand your role as the Project Manager. Then, let's start Phase 1. Ask me how I want to structure the incoming telemetry JSON payload.

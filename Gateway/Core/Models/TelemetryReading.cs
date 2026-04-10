@@ -1,0 +1,1 @@
+// The flat C# record representing our sensor data

@@ -1,7 +1,7 @@
-🚀 rocket_telemetry/
+🚀 rocket_telemetry.Gateway/
 │
 ├── 📂 Api/ # The Ingestion Layer (The Producer)
-│ └── 📄 TelemetryController.cs # HTTP POST endpoint to receive the JSON array
+│ └── 📄 TelemetryEndpoints.cs # HTTP POST endpoint to receive the JSON array
 │
 ├── 📂 Core/ # The Domain Layer (The Contract)
 │ ├── 📂 Models/

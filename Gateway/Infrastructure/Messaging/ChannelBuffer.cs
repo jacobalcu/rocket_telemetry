@@ -1,1 +1,0 @@
-// The Singleton wrapper holding our BoundedChannel
